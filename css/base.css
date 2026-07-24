@@ -1,0 +1,116 @@
+/* Brighter, high-contrast pixel RPG palette */
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --font-main: 'Be Vietnam Pro', 'Noto Sans', sans-serif;
+  --color-bg: #6c5ce7;
+  --color-bg-light: #ffeaa7;
+  --color-surface: #ffffff;
+  --color-accent: #e84393;
+  --color-accent-2: #fdcb6e;
+  --color-accent-3: #00b894;
+  --color-magic: #a29bfe;
+  --color-cyan: #00cec9;
+  --color-text: #2d3436;
+  --color-text-on-dark: #ffffff;
+  --color-text-muted: #636e72;
+  --color-danger: #d63031;
+  --color-hp: #ff7675;
+  --color-exp: #00cec9;
+  --pixel-border: 4px;
+  --shadow-pixel: 5px 5px 0 #2d3436;
+  --shadow-3d: 6px 6px 0 #2d3436, 12px 12px 0 rgba(45, 52, 54, 0.25);
+  --z-scene: 1;
+  --z-hud: 50;
+  --z-overlay: 100;
+  --z-controls: 110;
+  --z-audio: 120;
+}
+
+html {
+  font-size: 16px;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  font-family: var(--font-main);
+  background: linear-gradient(160deg, #a29bfe 0%, #fd79a8 45%, #ffeaa7 100%);
+  color: var(--color-text);
+  overflow: hidden;
+  min-height: 100dvh;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+.skip-link {
+  position: absolute;
+  top: -100%;
+  left: 1rem;
+  z-index: 9999;
+  padding: 0.5rem 1rem;
+  background: var(--color-accent-2);
+  color: var(--color-text);
+  font-weight: 700;
+  text-decoration: none;
+  border: 3px solid #2d3436;
+}
+
+.skip-link:focus { top: 1rem; }
+
+.app {
+  position: relative;
+  width: 100%;
+  min-height: 100dvh;
+  overflow: hidden;
+}
+
+.scene {
+  position: absolute;
+  inset: 0;
+  display: none;
+  flex-direction: column;
+  opacity: 0;
+  pointer-events: none;
+  z-index: var(--z-scene);
+}
+
+.scene--active {
+  display: flex;
+  opacity: 1;
+  pointer-events: auto;
+}
+
+h1, h2, h3 {
+  letter-spacing: 0.02em;
+  line-height: 1.2;
+}
+
+p {
+  line-height: 1.65;
+  max-width: 65ch;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

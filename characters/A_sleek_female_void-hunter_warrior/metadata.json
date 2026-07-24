@@ -1,0 +1,36 @@
+{
+  "group_id": null,
+  "states": [
+    {
+      "character": {
+        "id": "520b3865-74cf-4f6c-b8c8-48c1a05b7f1c",
+        "name": "A sleek female void-hunter warrior,",
+        "prompt": "A sleek female void-hunter warrior, original character design, wearing a form-fitting organic biomechanical exosuit in deep violet and black, elegant alien armor plates with glowing magenta bioluminescent veins, twin shoulder-mounted living energy cannons, athletic silhouette, long flowing dark hair, determined expression, dynamic combat-ready pose, low top-down 3/4 perspective for an action roguelike game, high-contrast pixel art, crisp black outlines, readable silhouette, clean sprite proportions, detailed but game-ready, subtle energy particles, sci-fi fantasy aesthetic, rich purple color palette with cyan highlights, 32x32 or 64x64 sprite quality, inspired by modern MOBA champion aesthetics while remaining completely original.",
+        "size": {
+          "width": 92,
+          "height": 92
+        },
+        "template_id": "mannequin",
+        "directions": 8,
+        "view": "low top-down",
+        "created_at": "2026-07-22T10:06:23.906359+00:00"
+      },
+      "folder": "A_sleek_female_void-hunter_warrior",
+      "frames": {
+        "rotations": {
+          "south": "A_sleek_female_void-hunter_warrior/rotations/south.png",
+          "south-east": "A_sleek_female_void-hunter_warrior/rotations/south-east.png",
+          "east": "A_sleek_female_void-hunter_warrior/rotations/east.png",
+          "north-east": "A_sleek_female_void-hunter_warrior/rotations/north-east.png",
+          "north": "A_sleek_female_void-hunter_warrior/rotations/north.png",
+          "north-west": "A_sleek_female_void-hunter_warrior/rotations/north-west.png",
+          "west": "A_sleek_female_void-hunter_warrior/rotations/west.png",
+          "south-west": "A_sleek_female_void-hunter_warrior/rotations/south-west.png"
+        },
+        "animations": {}
+      }
+    }
+  ],
+  "export_version": "3.1",
+  "export_date": "2026-07-22T10:12:48.915547"
+}

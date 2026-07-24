@@ -1,0 +1,36 @@
+{
+  "group_id": null,
+  "states": [
+    {
+      "character": {
+        "id": "05c7e3b7-6d44-407d-9d07-1025b262ba89",
+        "name": "A tall, elite techno-knight wielding",
+        "prompt": "A tall, elite techno-knight wielding a massive transforming energy warhammer, original character design, luxurious white, black, and metallic gold powered armor with subtle red accents, angular high-tech plating, glowing blue energy core embedded in the chest, elegant mechanical pauldrons, sleek athletic build, confident champion stance, futuristic ceremonial armor mixed with advanced engineering, oversized gravity hammer emitting blue energy, clean geometric ornamentation, premium esports-inspired aesthetic, top-down 3/4 perspective for a roguelike action game, highly readable silhouette, crisp black outlines, vibrant pixel art, limited but rich color palette, animation-friendly sprite, no background, transparent background, 64\u00d764 or 96\u00d796 game sprite quality.",
+        "size": {
+          "width": 92,
+          "height": 92
+        },
+        "template_id": "mannequin",
+        "directions": 8,
+        "view": "low top-down",
+        "created_at": "2026-07-22T10:16:12.898181+00:00"
+      },
+      "folder": "A_tall_elite_techno-knight_wielding",
+      "frames": {
+        "rotations": {
+          "south": "A_tall_elite_techno-knight_wielding/rotations/south.png",
+          "south-east": "A_tall_elite_techno-knight_wielding/rotations/south-east.png",
+          "east": "A_tall_elite_techno-knight_wielding/rotations/east.png",
+          "north-east": "A_tall_elite_techno-knight_wielding/rotations/north-east.png",
+          "north": "A_tall_elite_techno-knight_wielding/rotations/north.png",
+          "north-west": "A_tall_elite_techno-knight_wielding/rotations/north-west.png",
+          "west": "A_tall_elite_techno-knight_wielding/rotations/west.png",
+          "south-west": "A_tall_elite_techno-knight_wielding/rotations/south-west.png"
+        },
+        "animations": {}
+      }
+    }
+  ],
+  "export_version": "3.1",
+  "export_date": "2026-07-22T10:28:55.841591"
+}

@@ -1,0 +1,194 @@
+/* Visual effects - CRT, screen shake, scene transitions, card animations */
+
+.crt-overlay {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 200;
+  background: repeating-linear-gradient(
+    0deg,
+    rgba(0, 0, 0, 0.08) 0px,
+    rgba(0, 0, 0, 0.08) 1px,
+    transparent 1px,
+    transparent 3px
+  );
+  opacity: 0.22;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .crt-overlay {
+    display: none;
+  }
+}
+
+.screen-shake {
+  width: 100%;
+  min-height: 100dvh;
+  transition: transform 0.05s linear;
+}
+
+.screen-shake--shake {
+  animation: screen-shake 0.4s ease-out;
+}
+
+@keyframes screen-shake {
+  0%, 100% { transform: translate(0, 0); }
+  10% { transform: translate(-6px, 3px); }
+  20% { transform: translate(5px, -4px); }
+  30% { transform: translate(-4px, -3px); }
+  40% { transform: translate(4px, 4px); }
+  50% { transform: translate(-3px, 2px); }
+  60% { transform: translate(3px, -2px); }
+  70% { transform: translate(-2px, 1px); }
+  80% { transform: translate(2px, -1px); }
+}
+
+/* Scene blur + float transitions */
+.scene--exit {
+  animation: scene-blur-out 0.42s cubic-bezier(0.4, 0, 1, 1) forwards;
+  pointer-events: none;
+}
+
+.scene--enter {
+  opacity: 0;
+  filter: blur(14px);
+  transform: translateY(28px) scale(0.97);
+}
+
+.scene--enter.scene--enter-active {
+  animation: scene-float-in 0.72s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes scene-blur-out {
+  0% {
+    opacity: 1;
+    filter: blur(0);
+    transform: scale(1);
+  }
+  100% {
+    opacity: 0;
+    filter: blur(16px);
+    transform: scale(1.03) translateY(-12px);
+  }
+}
+
+@keyframes scene-float-in {
+  0% {
+    opacity: 0;
+    filter: blur(14px);
+    transform: translateY(28px) scale(0.97);
+  }
+  55% {
+    opacity: 1;
+    filter: blur(2px);
+    transform: translateY(-6px) scale(1.01);
+  }
+  100% {
+    opacity: 1;
+    filter: blur(0);
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Transition flash overlay */
+.scene-flash {
+  position: fixed;
+  inset: 0;
+  z-index: 180;
+  pointer-events: none;
+  opacity: 0;
+  background:
+    radial-gradient(circle at 50% 50%, rgba(255, 234, 167, 0.55) 0%, transparent 55%),
+    radial-gradient(circle at 30% 40%, rgba(253, 121, 168, 0.35) 0%, transparent 40%),
+    radial-gradient(circle at 70% 60%, rgba(116, 185, 255, 0.3) 0%, transparent 40%);
+}
+
+.scene-flash--active {
+  animation: scene-flash-pulse 0.65s ease-out forwards;
+}
+
+@keyframes scene-flash-pulse {
+  0% { opacity: 0; }
+  25% { opacity: 0.85; }
+  100% { opacity: 0; }
+}
+
+/* Staggered card float-in */
+.card-enter {
+  opacity: 0;
+  filter: blur(10px);
+  transform: translateY(36px) rotateX(6deg);
+  transform-origin: center bottom;
+}
+
+.card-enter--active {
+  animation: card-float-in 0.75s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes card-float-in {
+  0% {
+    opacity: 0;
+    filter: blur(10px);
+    transform: translateY(36px) rotateX(6deg) scale(0.94);
+  }
+  60% {
+    opacity: 1;
+    filter: blur(1px);
+    transform: translateY(-8px) rotateX(1deg) scale(1.02);
+  }
+  100% {
+    opacity: 1;
+    filter: blur(0);
+    transform: translateY(0) rotateX(0) scale(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .scene--exit,
+  .scene--enter,
+  .scene--enter-active,
+  .card-enter,
+  .card-enter--active {
+    animation: none !important;
+    opacity: 1 !important;
+    filter: none !important;
+    transform: none !important;
+  }
+}
+
+.damage-float {
+  position: fixed;
+  font-weight: 800;
+  font-size: 1rem;
+  color: #fff;
+  text-shadow: 2px 2px 0 #000;
+  pointer-events: none;
+  z-index: 150;
+  animation: damage-float 0.8s ease-out forwards;
+}
+
+.damage-float--crit {
+  color: #ffd93d;
+  font-size: 1.25rem;
+}
+
+@keyframes damage-float {
+  0% { opacity: 1; transform: translateY(0) scale(1); }
+  100% { opacity: 0; transform: translateY(-40px) scale(1.2); }
+}
+
+.confetti-piece {
+  position: fixed;
+  width: 8px;
+  height: 8px;
+  pointer-events: none;
+  z-index: 190;
+  animation: confetti-fall linear forwards;
+}
+
+@keyframes confetti-fall {
+  to {
+    transform: translateY(100vh) rotate(720deg);
+    opacity: 0;
+  }
+}

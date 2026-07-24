@@ -1,0 +1,36 @@
+{
+  "group_id": null,
+  "states": [
+    {
+      "character": {
+        "id": "00ffbc71-19e1-4a71-80a4-9cedaa96042a",
+        "name": "yuumi from league of legends",
+        "prompt": "yuumi from league of legends",
+        "size": {
+          "width": 92,
+          "height": 92
+        },
+        "template_id": "bear",
+        "directions": 8,
+        "view": "low top-down",
+        "created_at": "2026-07-22T07:24:08.00548+00:00"
+      },
+      "folder": "yuumi_from_league_of_legends",
+      "frames": {
+        "rotations": {
+          "south": "yuumi_from_league_of_legends/rotations/south.png",
+          "south-east": "yuumi_from_league_of_legends/rotations/south-east.png",
+          "east": "yuumi_from_league_of_legends/rotations/east.png",
+          "north-east": "yuumi_from_league_of_legends/rotations/north-east.png",
+          "north": "yuumi_from_league_of_legends/rotations/north.png",
+          "north-west": "yuumi_from_league_of_legends/rotations/north-west.png",
+          "west": "yuumi_from_league_of_legends/rotations/west.png",
+          "south-west": "yuumi_from_league_of_legends/rotations/south-west.png"
+        },
+        "animations": {}
+      }
+    }
+  ],
+  "export_version": "3.1",
+  "export_date": "2026-07-22T07:55:18.481205"
+}

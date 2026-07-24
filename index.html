@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="description" content="Hành trình chúc mừng sinh nhật - trò chơi pixel RPG">
+  <title>Chúc Mừng Sinh Nhật Chị!</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/pixel-ui.css">
+  <link rel="stylesheet" href="css/scenes.css">
+  <link rel="stylesheet" href="css/effects.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Bỏ qua đến nội dung</a>
+
+  <div id="crt-overlay" class="crt-overlay" aria-hidden="true"></div>
+  <div id="scene-flash" class="scene-flash" aria-hidden="true"></div>
+  <div id="screen-shake" class="screen-shake">
+    <div id="app" class="app">
+
+      <!-- INTRO -->
+      <section id="scene-intro" class="scene scene--active" data-scene="intro">
+        <div class="intro-bg"></div>
+
+        <header class="intro-top-banner" aria-hidden="true">
+          <div class="birthday-deco__bunting intro-top-banner__bunting"></div>
+        </header>
+
+        <div class="intro-ambient" aria-hidden="true">
+          <div class="birthday-deco__confetti-bg"></div>
+          <div class="intro-corner intro-corner--tl">
+            <span class="intro-corner__balloon intro-corner__balloon--1">🎈</span>
+            <span class="intro-corner__balloon intro-corner__balloon--2">🎈</span>
+            <span class="intro-corner__balloon intro-corner__balloon--3">🎈</span>
+          </div>
+          <div class="intro-corner intro-corner--tr">
+            <span class="intro-corner__balloon intro-corner__balloon--1">🎈</span>
+            <span class="intro-corner__balloon intro-corner__balloon--2">🎈</span>
+            <span class="intro-corner__balloon intro-corner__balloon--3">🎈</span>
+          </div>
+          <span class="intro-ambient__float intro-ambient__float--1">✨</span>
+          <span class="intro-ambient__float intro-ambient__float--2">⭐</span>
+          <span class="intro-ambient__float intro-ambient__float--3">🎀</span>
+          <span class="intro-ambient__float intro-ambient__float--4">🎉</span>
+        </div>
+
+        <div class="intro-stage">
+          <div class="intro-board">
+            <header class="intro-board__header">
+              <p class="intro-board__eyebrow">🎂 CHÚC MỪNG SINH NHẬT CHỊ 🎂</p>
+              <div class="pixel-logo">
+                <span class="pixel-logo__star" aria-hidden="true">★</span>
+                <h1 class="pixel-title">HERA QUEST</h1>
+                <p class="pixel-subtitle">Phiên bản Sinh Nhật</p>
+              </div>
+            </header>
+
+            <div class="intro-board__hero" aria-hidden="true">
+              <div class="intro-hero-scene">
+                <div class="intro-hero-scene__spark intro-hero-scene__spark--1">✦</div>
+                <div class="intro-hero-scene__spark intro-hero-scene__spark--2">✦</div>
+                <div class="intro-hero-scene__gift">🎁</div>
+                <div class="intro-hero-scene__cake">
+                  <span class="intro-cake__candle"></span>
+                  <span class="intro-cake__candle"></span>
+                  <span class="intro-cake__layer intro-cake__layer--top"></span>
+                  <span class="intro-cake__layer intro-cake__layer--mid"></span>
+                  <span class="intro-cake__layer intro-cake__layer--base"></span>
+                </div>
+                <div class="intro-hero-scene__star">⭐</div>
+              </div>
+              <p class="intro-board__hero-caption">Một cuộc phiêu lưu pixel dành riêng cho chị</p>
+            </div>
+
+            <div class="intro-board__controls">
+              <p class="loading-text" id="loading-text">Đang tải ký ức...</p>
+              <div class="loading-bar loading-bar--intro">
+                <div class="loading-bar__fill" id="loading-bar-fill"></div>
+              </div>
+              <button class="pixel-btn pixel-btn--primary pixel-btn--pulse pixel-btn--start" id="btn-start" hidden>
+                Bắt đầu
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TITLE CARD -->
+      <section id="scene-title" class="scene" data-scene="title">
+        <div class="title-bg"></div>
+
+        <header class="intro-top-banner title-top-banner" aria-hidden="true">
+          <div class="birthday-deco__bunting intro-top-banner__bunting"></div>
+        </header>
+
+        <div class="title-ambient" aria-hidden="true">
+          <div class="birthday-deco__confetti-bg"></div>
+          <div class="birthday-deco__sparkles"></div>
+          <div class="intro-corner intro-corner--tl">
+            <span class="intro-corner__balloon intro-corner__balloon--1">🎈</span>
+            <span class="intro-corner__balloon intro-corner__balloon--2">🎈</span>
+            <span class="intro-corner__balloon intro-corner__balloon--3">🎈</span>
+          </div>
+          <div class="intro-corner intro-corner--tr">
+            <span class="intro-corner__balloon intro-corner__balloon--1">🎈</span>
+            <span class="intro-corner__balloon intro-corner__balloon--2">🎈</span>
+            <span class="intro-corner__balloon intro-corner__balloon--3">🎈</span>
+          </div>
+          <span class="title-ambient__float title-ambient__float--1">🎂</span>
+          <span class="title-ambient__float title-ambient__float--2">🎁</span>
+          <span class="title-ambient__float title-ambient__float--3">✨</span>
+          <span class="title-ambient__float title-ambient__float--4">🎉</span>
+          <span class="title-ambient__float title-ambient__float--5">⭐</span>
+          <span class="title-ambient__float title-ambient__float--6">🎊</span>
+          <span class="title-ambient__float title-ambient__float--7 title-ambient__float--spin">🎀</span>
+          <span class="title-ambient__float title-ambient__float--8 title-ambient__float--spin">🎈</span>
+        </div>
+
+        <div class="title-stage">
+          <div class="title-board title-card">
+            <p class="title-card__eyebrow">Một cuộc phiêu lưu dành riêng cho</p>
+            <h2 class="title-card__headline">Hành Trình Chúc Mừng Sinh Nhật</h2>
+            <p class="title-card__name">Huyen Trang Hera</p>
+            <p class="title-card__hint">Nhấn tiếp tục để chọn nhân vật</p>
+            <button class="pixel-btn pixel-btn--primary" id="btn-title-continue">Tiếp tục</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- CHARACTER SELECT -->
+      <section id="scene-characters" class="scene" data-scene="characters">
+        <div class="chars-bg"></div>
+
+        <header class="intro-top-banner chars-top-banner" aria-hidden="true">
+          <div class="birthday-deco__bunting intro-top-banner__bunting"></div>
+        </header>
+
+        <div class="chars-ambient" aria-hidden="true">
+          <div class="birthday-deco__confetti-bg"></div>
+          <div class="birthday-deco__sparkles"></div>
+          <div class="intro-corner intro-corner--tl">
+            <span class="intro-corner__balloon intro-corner__balloon--1">🎈</span>
+            <span class="intro-corner__balloon intro-corner__balloon--2">🎈</span>
+            <span class="intro-corner__balloon intro-corner__balloon--3">🎈</span>
+          </div>
+          <div class="intro-corner intro-corner--tr">
+            <span class="intro-corner__balloon intro-corner__balloon--1">🎈</span>
+            <span class="intro-corner__balloon intro-corner__balloon--2">🎈</span>
+            <span class="intro-corner__balloon intro-corner__balloon--3">🎈</span>
+          </div>
+          <span class="chars-ambient__float chars-ambient__float--1">🎂</span>
+          <span class="chars-ambient__float chars-ambient__float--2">🎁</span>
+          <span class="chars-ambient__float chars-ambient__float--3">✨</span>
+          <span class="chars-ambient__float chars-ambient__float--4">🎉</span>
+          <span class="chars-ambient__float chars-ambient__float--5">⭐</span>
+          <span class="chars-ambient__float chars-ambient__float--6">🎊</span>
+          <span class="chars-ambient__float chars-ambient__float--7 chars-ambient__float--spin">🎀</span>
+          <span class="chars-ambient__float chars-ambient__float--8">🎈</span>
+        </div>
+
+        <div class="chars-stage">
+          <header class="scene-header scene-header--chars">
+            <h2 class="scene-header__title">Chọn Tướng</h2>
+            <p class="scene-header__sub scene-header__sub--prominent">Ahri · Kai'Sa · Jayce — ai sẽ hạ Yuumi hôm nay?</p>
+          </header>
+          <div class="char-grid" id="char-grid">
+            <button class="char-card char-card--lavender" data-char="mage">
+              <canvas class="char-card__sprite" width="96" height="96" data-char-sprite="mage"></canvas>
+              <h3 class="char-card__name">Ahri · Cửu Vĩ</h3>
+              <p class="char-card__desc">Hôn gió làm chậm · sát thương cao · HP & tầm cân bằng</p>
+            </button>
+            <button class="char-card char-card--sky" data-char="sniper">
+              <canvas class="char-card__sprite" width="96" height="96" data-char-sprite="sniper"></canvas>
+              <h3 class="char-card__name">Kai'Sa · Void Hunter</h3>
+              <p class="char-card__desc">Tia plasma cực nhanh · tầm xa nhất · HP thấp nhất</p>
+            </button>
+            <button class="char-card char-card--mint" data-char="hunter">
+              <canvas class="char-card__sprite" width="96" height="96" data-char-sprite="hunter"></canvas>
+              <h3 class="char-card__name">Jayce · HexTech</h3>
+              <p class="char-card__desc">Búa cận chiến + pháo tầm xa · HP cao nhất</p>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- STAGE 1: FOREST -->
+      <section id="scene-stage1" class="scene scene--stage scene--stage1" data-scene="stage1">
+        <div class="stage-bg stage-bg--forest"></div>
+
+        <header class="intro-top-banner stage-top-banner" aria-hidden="true">
+          <div class="birthday-deco__bunting intro-top-banner__bunting"></div>
+        </header>
+
+        <div class="stage-ambient stage-ambient--forest" aria-hidden="true">
+          <div class="birthday-deco__confetti-bg"></div>
+          <div class="birthday-deco__sparkles"></div>
+          <span class="stage-prop stage-prop--drift" style="left:4%;top:18%;--delay:0s">🎈</span>
+          <span class="stage-prop stage-prop--drift" style="left:92%;top:14%;--delay:1.1s">🎈</span>
+          <span class="stage-prop stage-prop--float" style="left:8%;top:42%;--delay:0.4s">🧋</span>
+          <span class="stage-prop stage-prop--twinkle" style="left:88%;top:38%;--delay:0.7s">🎉</span>
+          <span class="stage-prop stage-prop--float" style="left:6%;top:72%;--delay:1.3s">🥳</span>
+          <span class="stage-prop stage-prop--twinkle" style="left:90%;top:68%;--delay:0.2s">⭐</span>
+          <span class="stage-prop stage-prop--twinkle stage-prop--float" style="left:14%;top:28%;--delay:1.6s">✨</span>
+          <span class="stage-prop stage-prop--float" style="left:82%;top:52%;--delay:0.9s">🎊</span>
+          <span class="stage-prop stage-prop--twinkle" style="left:48%;top:12%;--delay:0.5s">🕯️</span>
+          <span class="stage-prop stage-prop--float" style="left:72%;top:82%;--delay:1.4s">🎀</span>
+          <span class="stage-prop stage-prop--gift stage-prop--float" style="left:22%;top:58%;--delay:0.3s" aria-hidden="true">
+            <span class="stage-prop-gift__bow"></span>
+            <span class="stage-prop-gift__box"></span>
+          </span>
+          <span class="stage-prop stage-prop--gift stage-prop--float" style="right:18%;top:24%;--delay:1.8s" aria-hidden="true">
+            <span class="stage-prop-gift__bow"></span>
+            <span class="stage-prop-gift__box stage-prop-gift__box--pink"></span>
+          </span>
+        </div>
+
+        <div class="stage-stage">
+          <div class="stage-content stage-content--polished">
+            <div class="memory-card memory-card--forest memory-card--board">
+              <div class="memory-card__frame">
+                <img class="memory-card__img" src="https://picsum.photos/seed/hera-forest-memory/480/280" alt="Ký ức rừng pixel - thay ảnh sau">
+              </div>
+              <div class="memory-card__body">
+                <span class="memory-card__tag memory-card__tag--badge">Giai đoạn 1 · Rừng Pixel</span>
+                <h2 class="memory-card__title">NPC Rừng Chúc Mừng</h2>
+                <p class="memory-card__text" id="memory-stage1">
+                  Đánh flex với chị chắc thấy chị đi farm quái rừng nhiều nhất!
+                  <br>
+                  ༼ つ ◕_◕ ༽つ
+                </p>
+              </div>
+            </div>
+            <div class="dialog-box dialog-box--forest dialog-box--board" id="dialog-stage1">
+              <div class="dialog-box__portrait-wrap">
+                <div class="dialog-box__portrait dialog-box__portrait--npc"></div>
+              </div>
+              <div class="dialog-box__content">
+                <p class="dialog-box__name dialog-box__name--badge">NPC Rừng Già</p>
+                <p class="dialog-box__text">Nhưng hôm nay không phải ngày đi farm rừng, mà là ngày được cả rừng chúc mừng sinh nhật!</p>
+                <button class="pixel-btn pixel-btn--primary pixel-btn--small" id="btn-stage1-next">Tiếp tục hành trình</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- STAGE 2: PORTAL -->
+      <section id="scene-stage2" class="scene scene--stage" data-scene="stage2">
+        <div class="stage-bg stage-bg--portal"></div>
+        <canvas id="portal-particles" class="portal-canvas"></canvas>
+        <div class="birthday-deco" aria-hidden="true">
+          <div class="birthday-deco__bunting"></div>
+          <div class="birthday-deco__confetti-bg"></div>
+          <div class="birthday-deco__ribbons"></div>
+          <span class="deco-item" style="left:6%;top:18%;--delay:0.2s">⭐</span>
+          <span class="deco-item" style="left:91%;top:20%;--delay:0.9s">⭐</span>
+          <span class="deco-item" style="left:8%;top:80%;--delay:1.1s">✨</span>
+          <span class="deco-item" style="left:87%;top:76%;--delay:0.4s">🎉</span>
+          <span class="deco-item deco-item--balloon" style="left:48%;top:10%;--delay:0.6s">🎈</span>
+        </div>
+        <div class="stage-content">
+          <div class="memory-card memory-card--portal">
+            <img class="memory-card__img" src="https://picsum.photos/seed/hera-portal-memory/480/280" alt="Ký ức cổng phép - thay ảnh sau">
+            <div class="memory-card__body">
+              <span class="memory-card__tag">Giai đoạn 2 · Cổng Phép</span>
+              <h2 class="memory-card__title">Thu Thập Ngôi Sao</h2>
+              <p class="memory-card__text" id="memory-stage2">
+                Thu thập 6 ngôi sao tượng trưng cho 6 chức vô địch của T1 nha chị =))
+              </p>
+            </div>
+          </div>
+          <div class="star-collect pixel-card pixel-card--compact pixel-card--lavender" id="star-collect">
+            <p class="star-collect__label">Chạm các ngôi sao!</p>
+            <div class="star-field" id="star-field"></div>
+            <p class="star-collect__count"><span id="star-count">0</span> / 6</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- STAGE 3: CRATE -->
+      <section id="scene-stage3" class="scene scene--stage" data-scene="stage3">
+        <div class="stage-bg stage-bg--crate"></div>
+        <div class="birthday-deco" aria-hidden="true">
+          <div class="birthday-deco__bunting"></div>
+          <div class="birthday-deco__sparkles"></div>
+          <div class="birthday-deco__confetti-bg"></div>
+          <span class="deco-item" style="left:5%;top:16%;--delay:0s">🎁</span>
+          <span class="deco-item" style="left:92%;top:14%;--delay:0.7s">🎁</span>
+          <span class="deco-item" style="left:7%;top:78%;--delay:1s">🎀</span>
+          <span class="deco-item" style="left:89%;top:80%;--delay:0.3s">🍰</span>
+          <span class="deco-item deco-item--balloon" style="left:12%;top:40%;--delay:1.2s">🎈</span>
+          <span class="deco-item deco-item--balloon" style="left:85%;top:42%;--delay:0.5s">🎈</span>
+        </div>
+        <div class="stage-content stage-content--center">
+          <div class="memory-card memory-card--compact memory-card--crate">
+            <img class="memory-card__img" src="https://picsum.photos/seed/hera-crate-memory/480/280" alt="Ký ức thùng quà - thay ảnh sau">
+            <div class="memory-card__body">
+              <span class="memory-card__tag">Giai đoạn 3 · Thùng Quà</span>
+              <h2 class="memory-card__title">Mở Thùng Sinh Nhật</h2>
+              <p class="memory-card__text" id="memory-stage3">
+                Không biết cái gì ẩn chứa trong này nhỉ...
+              </p>
+            </div>
+          </div>
+          <div class="crate-scene" id="crate-scene">
+            <button class="crate" id="crate-btn" aria-label="Mở thùng quà">
+              <span class="crate__lid" id="crate-lid"></span>
+              <span class="crate__body"></span>
+              <span class="crate__label">THÙNG QUÀ</span>
+            </button>
+            <div class="crate-reveal" id="crate-reveal" hidden>
+              <p class="crate-reveal__text">Chị đã nhận được: <strong>vé vào Summoner's Rift</strong></p>
+              <button class="pixel-btn pixel-btn--primary" id="btn-stage3-next">Đến trận Boss Yuumi!</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- STAGE 4: MINIGAME -->
+      <section id="scene-minigame" class="scene" data-scene="minigame">
+        <div class="game-wrap" id="game-wrap">
+          <canvas id="game-canvas"></canvas>
+          <div class="game-hud" id="game-hud">
+            <div class="hud-row">
+              <div class="hud-bar hud-bar--hp">
+                <span class="hud-bar__label">HP</span>
+                <div class="hud-bar__track"><div class="hud-bar__fill hud-bar__fill--hp" id="hud-hp"></div></div>
+              </div>
+              <div class="hud-bar hud-bar--exp">
+                <span class="hud-bar__label">EXP</span>
+                <div class="hud-bar__track"><div class="hud-bar__fill hud-bar__fill--exp" id="hud-exp"></div></div>
+              </div>
+            </div>
+            <div class="hud-stats">
+              <span class="hud-stat hud-stat--lives">♥ <strong id="hud-lives">3</strong></span>
+              <span class="hud-stat">Sóng <strong id="hud-wave">1/3</strong></span>
+              <span class="hud-stat">Cấp <strong id="hud-level">1</strong></span>
+              <span class="hud-stat">Hạ <strong id="hud-kills">0</strong></span>
+              <span class="hud-stat hud-stat--timer">Tiếp: <strong id="hud-timer">25</strong>s</span>
+            </div>
+          </div>
+          <div class="game-overlay" id="game-overlay" hidden>
+            <div class="overlay-panel" id="overlay-panel"></div>
+          </div>
+          <div class="mobile-controls" id="mobile-controls">
+            <div class="joystick" id="joystick">
+              <div class="joystick__base"></div>
+              <div class="joystick__stick" id="joystick-stick"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ENDING -->
+      <section id="scene-ending" class="scene" data-scene="ending">
+        <canvas id="ending-canvas" class="ending-canvas" aria-hidden="true"></canvas>
+        <div class="ending-bg"></div>
+
+        <header class="intro-top-banner ending-top-banner" aria-hidden="true">
+          <div class="birthday-deco__bunting intro-top-banner__bunting"></div>
+        </header>
+
+        <div class="ending-ambient" aria-hidden="true">
+          <div class="birthday-deco__confetti-bg"></div>
+          <div class="birthday-deco__sparkles"></div>
+          <span class="ending-prop ending-prop--drift" style="left:3%;top:20%;--delay:0s">🎈</span>
+          <span class="ending-prop ending-prop--drift" style="left:94%;top:16%;--delay:1s">🎈</span>
+          <span class="ending-prop ending-prop--float" style="left:7%;top:44%;--delay:0.5s">🧋</span>
+          <span class="ending-prop ending-prop--sparkle" style="left:88%;top:40%;--delay:0.8s">🎉</span>
+          <span class="ending-prop ending-prop--sparkle" style="left:12%;top:68%;--delay:1.4s">⭐</span>
+          <span class="ending-prop ending-prop--sparkle" style="left:86%;top:64%;--delay:0.3s">⭐</span>
+          <span class="ending-prop ending-prop--float" style="left:20%;top:78%;--delay:1.1s">🥳</span>
+          <span class="ending-prop ending-prop--float" style="left:78%;top:24%;--delay:1.6s">🎊</span>
+          <span class="ending-prop ending-prop--sparkle ending-prop--float" style="left:48%;top:14%;--delay:0.6s">✨</span>
+          <span class="ending-prop ending-prop--float" style="left:62%;top:82%;--delay:0.9s">🎀</span>
+          <span class="ending-prop ending-prop--gift ending-prop--float" style="left:10%;top:30%;--delay:0.2s">
+            <span class="ending-prop-gift__bow"></span>
+            <span class="ending-prop-gift__box"></span>
+          </span>
+          <span class="ending-prop ending-prop--gift ending-prop--float" style="right:12%;top:52%;--delay:1.3s">
+            <span class="ending-prop-gift__bow"></span>
+            <span class="ending-prop-gift__box ending-prop-gift__box--pink"></span>
+          </span>
+        </div>
+
+        <div class="ending-stage">
+          <div class="ending-content">
+            <h1 class="achievement ending-title" id="achievement">Happy Birthday!</h1>
+
+            <div class="birthday-cake-3d" id="birthday-cake-wrap">
+              <canvas id="birthday-cake-canvas" aria-label="Bánh sinh nhật 3D — kéo để xoay, chạm để bắn pháo hoa"></canvas>
+              <p class="birthday-cake-3d__hint">Kéo để xoay bánh · Chạm để bắn pháo hoá ✨</p>
+            </div>
+
+            <div class="birthday-card-flip" id="birthday-card-flip">
+              <button type="button" class="birthday-card-flip__prompt" id="birthday-card-open" aria-label="Mở thiệp chúc mừng">
+                <span class="birthday-card-flip__arrow" aria-hidden="true">↓</span>
+                Mở thiệp ở đây
+              </button>
+              <div class="birthday-card-flip__scene">
+                <div class="birthday-card-flip__inner" id="birthday-card-inner">
+                  <div class="birthday-card-flip__face birthday-card-flip__face--cover" id="birthday-card-cover">
+                    <div class="birthday-card-cover__frame">
+                      <span class="birthday-card-cover__monogram">H</span>
+                      <p class="birthday-card-cover__subtitle">Huyen Trang Hera</p>
+                      <div class="birthday-card-cover__foil" aria-hidden="true"></div>
+                    </div>
+                  </div>
+                  <div class="birthday-card-flip__face birthday-card-flip__face--inside">
+                    <div class="birthday-card birthday-message" id="birthday-card">
+                      <div class="birthday-card__body">
+                        <div class="birthday-card__pages" id="birthday-card-pages">
+                          <article class="birthday-card__page birthday-card__page--active" data-page="0">
+                            <h2 class="birthday-message__title">Gửi Huyen Trang Hera</h2>
+                            <p class="birthday-message__text">
+                              Chúc mừng sinh nhật chị gái tuyệt vời nhất vũ trụ pixel này! Cảm ơn chị vì luôn mang đến tiếng cười, những lần "buff" em đến tụt cả huyết, và cả những khoảnh khắc làm em quên mất là đang stress cái gì. =))
+                            </p>
+                          </article>
+                          <article class="birthday-card__page" data-page="1" hidden>
+                            <h2 class="birthday-message__title">Lời chúc năm mới</h2>
+                            <p class="birthday-message__text">
+                              Năm nay chúc em khỏe mạnh, hay cười, hay ăn, và đạt nhiều top 1 hơn nữa — cả trong game lẫn top 1 ngoài đời nhé.
+                            </p>
+                          </article>
+                          <article class="birthday-card__page" data-page="2" hidden>
+                            <h2 class="birthday-message__title">Ghi chú bí mật ♥</h2>
+                            <p class="birthday-message__text">
+                              Chị Hera đã hạ Yuumi - kẻ thù số 1, thu đủ sao, mở thùng quà và hoàn thành cả Summoner's Rift sinh nhật. Quá dữ !!!
+                            </p>
+                            <p class="birthday-message__sign">With love · Em quý chị nhiều lắm ♥</p>
+                          </article>
+                        </div>
+                      </div>
+                      <footer class="birthday-card__nav" id="birthday-card-nav">
+                        <button type="button" class="pixel-btn pixel-btn--small birthday-card__btn" id="btn-card-prev" disabled>Trang Trước</button>
+                        <span class="birthday-card__indicator" id="card-page-indicator">1 / 3</span>
+                        <button type="button" class="pixel-btn pixel-btn--small pixel-btn--primary birthday-card__btn" id="btn-card-next">Trang Tiếp</button>
+                      </footer>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <button class="pixel-btn pixel-btn--primary ending-replay" id="btn-replay">Chơi lại từ đầu</button>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </div>
+
+  <nav class="global-controls" aria-label="Điều khiển trang">
+    <button class="pixel-btn pixel-btn--icon global-controls__help" id="btn-help" aria-label="Hướng dẫn" title="Hướng dẫn">?</button>
+    <button class="pixel-btn pixel-btn--icon" id="btn-mute" aria-label="Bật/tắt âm thanh" title="Âm thanh">🔊</button>
+  </nav>
+
+  <div id="help-panel" class="help-panel" hidden role="dialog" aria-labelledby="help-panel-title" aria-modal="true">
+    <div class="help-panel__backdrop" id="help-backdrop"></div>
+    <div class="help-panel__card pixel-card pixel-card--overlay">
+      <h2 class="help-panel__title" id="help-panel-title">Hướng Dẫn Nhanh</h2>
+      <ul class="help-panel__list">
+        <li>Nhấn <strong>Bắt đầu</strong> để vào hành trình sinh nhật.</li>
+        <li>Chọn tướng Ahri, Kai'Sa hoặc Jayce.</li>
+        <li>Đọc thẻ ký ức, thu thập sao, mở thùng quà.</li>
+        <li>Trong trận: <strong>WASD</strong> di chuyển, chuột nhắm &amp; bắn.</li>
+        <li>Hạ Boss Yuumi tại Baron để mở màn kết!</li>
+      </ul>
+      <button class="pixel-btn pixel-btn--primary" id="btn-help-close">Đóng</button>
+    </div>
+  </div>
+
+  <main id="main-content" hidden></main>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
